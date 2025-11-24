@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Heritage Hats offers a range of handcrafted, high-quality hats.">
+<meta name="keywords" content="handcrafted hats, heritage hats, premium hats, timeless style, custom hats, rustic hats">
+
+<title>Heritage Hats</title>
+	
+<link rel="stylesheet" href="css/style.css">
+
+<!--	ICON FROM W3SCHOOLS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="js/script.js"></script>
+	
+</head>
+<body>
+
+<!-- Header Section -->
+<header>
+  <div class="logo"><img src="images/HeritageLogo.png" alt="Heritage Hats Logo" loading="lazy"></div>
+  <h1>Heritage Hats</h1>
+	
+
+
+  <nav class="topnav" id="myTopnav">
+	  <a></a>
+	  <a href="#about">About</a>
+	  <a href="#shop">Shop</a>
+	  <a href="#services">Services</a>
+	  <a href="#testimonials">Testimonials</a>
+	  <a href="#contact">Contact</a>
+	  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+	<i class="fa fa-bars"></i> </a> </nav>
+</header>	
+
+<!-- END Header Section --> 
+
+<!-- Hero Section -->
+<section id="hero">
+  <h2>Hats That Keep Arizona Covered</h2>
+  <p>Explore the Finest Hats of Arizona</p>
+
+	<a href="#shop" class="button-link">SHOP</a>
+ </section>
+<!-- END Hero Section --> 
+
+<!-- About Section -->
+<section id="about"> 
+  <!-- Main Heading -->
+  <h2>About Us</h2>
+  
+  <!-- Content Layout -->
+  <div class="about-content"> 
+    
+    <!--Who We Are -->
+    <div class="colums">
+      <h3>Who We Are</h3>
+      <p>The name Heritage Hats was born because I wanted a name that would express my passion
+		  to learn and carry on a skill and tradition
+		  about the way of life and the traditional culture of the southwest. I
+		  moved to Phoenix from Rockford, Illinois in 1981 and became infatuated 
+		  with the western lifestyle, particularly the life of the cowboy.
+		  I befriended two older gentlemen who taught me the techniques and 
+		  skills of cleaning and blocking western hats for cowboys. Steve Speros
+		  who owned Phoenix Exclusive Hatters and George Falkedes who owned Athens
+		  Hats became my mentors and taught me how to skillfully master the techniques
+		  and skills necessary to become a restoration expert. I am proud to have inherited
+		  their original cleaning and blocking equipment from 1912.</p>
+    </div>
+    
+    <!--	Cowboy nodding centered image -->
+    <div class="image"> <img src="images/Cowboy-Nodding.jpg" alt="Cowboy Nodding Hat"> </div>
+    
+    <!--  Awards -->
+    <div class="colums">
+      <h2>Awards</h2>
+		<h4>Throughout the years we have been recognized by our very own hats</h4>
+      <ul>
+        <li>Featured on Arizona Highways TV</li>
+        <li>Featured in Arizona Highways Magazine</li>
+        <li>Featured in the Arizona Republic</li>
+        <li>Featured in the Arizona International Sportsmen's Expo</li>
+        <li>Best of Phoenix in 2009 by New Times magazine</li>
+        <li>Winner of Best of Phoenix 2009 award</li>
+        <li>Winner of the Shoen’s Platinum Award</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- END About Section --> 
+  <h2>Shop Our Collection</h2>
+
+	<!-- Shop Section -->
+  <div id="myBtnContainer">
+    <button class="btn active" onclick="filterSelection('all')">Show all</button>
+    <button class="btn" onclick="filterSelection('Derby')">Derby</button>
+    <button class="btn" onclick="filterSelection('Fedora')">Fedora</button>
+    <button class="btn" onclick="filterSelection('Western')">Western</button>
+  </div>
+	
+
+<section id="shop">
+	<h4>View our newest collections and join the Heritage Hats Family</h4>
+    <div class="wrap">
+      <figure class="filterDiv Derby">
+        <img class="img-row" src="images/Derby.jpg" alt="Derby Hat">
+        <figcaption>Derby - $300</figcaption>
+      </figure>
+		<figure class="filterDiv Western">
+        <img class="img-row" src="images/DarkWestFelt.jpg" alt="Western Felt Hat">
+        <figcaption>Western Felt - $380</figcaption>
+      </figure>
+      <figure class="filterDiv Fedora">
+        <img class="img-row" src="images/FedoraStraw.jpg" alt="Fedora Hat">
+        <figcaption>Fedora Straw - $300</figcaption>
+      </figure>
+      <figure class="filterDiv Western">
+        <img class="img-row" src="images/WesternStrawHat.jpg" alt="Western Straw Hat">
+        <figcaption>Western Straw - $300</figcaption>
+      </figure>
+	  <figure class="filterDiv Fedora">
+        <img class="img-row" src="images/BlackFedora.jpg" alt="Fedora Hat">
+        <figcaption>Fedora Felt - $315</figcaption>
+      </figure>
+	  <figure class="filterDiv Derby">
+        <img class="img-row" src="images/StripedDerby.jpg" alt="Derby Hat">
+        <figcaption>Derby - $320</figcaption>
+      </figure>
+      <figure class="filterDiv Western">
+        <img class="img-row" src="images/WesternFelt.jpg" alt="Western Felt Hat">
+        <figcaption>Western Felt - $300</figcaption>
+      </figure>
+	  <figure class="filterDiv Fedora">
+        <img class="img-row" src="images/GreenFedoraHat.png" alt="Fedora Hat">
+        <figcaption>Fedora Felt - $380</figcaption>
+      </figure>
+    </div>
+  </section>
+<!-- END Shop Section --> 
+
+<!-- Services Section -->
+<section id="services">
+  <h2>Services</h2>
+<h4>Come on in and we'll service both you and your hat</h4>
+  <div class="wrap">
+    <figure> <img class="img-row" src="images/blocking.jpg" alt="Cleaning & Blocking">
+      <figcaption>Cleaning and Blocking - $30</figcaption>
+    </figure>
+    <figure> <img class="img-row" src="images/reshape.png" alt="Re-shaping Crown">
+      <figcaption>Re-shaping Crown - $45</figcaption>
+    </figure>
+    <figure> <img class="img-row" src="images/crafting.jpg" alt="Re-shaping Brim">
+      <figcaption>Re-shaping Brim - $45</figcaption>
+    </figure>
+  </div>
+</section>
+<!--	END Service Section--> 
+
+<!-- Testimonials Section -->
+<section id="testimonials">
+	<h2>Testimonials</h2>
+	<h4>Hear from our very own customers and their own reviews</h4>
+  <article>
+    <div> <img src="images/testimonial1.jpg" alt="Previous Customer Profile Picture">
+      <p>"Heritage Hats brings talent and quality together effortlessly. My hat feels both timeless and unique, drawing compliments every time I wear it. Highly recommend!"</p>
+      <p>- Terry W.</p>
+    </div>
+    <div> <img src="images/testimonial2.jpg" alt="Previous Customer Profile Picture">
+      <p>"Amazing craftsmanship and attention to detail! I love how each Heritage Hat feels personal, with such a rich sense of tradition. Will buy more!"</p>
+      <p>- Mike J.</p>
+    </div>
+    <div> <img src="images/testimonial3.jpg" alt="Previous Customer Profile Picture">
+      <p>"I bought a historic hat as a gift, and it was perfect! It feels sturdy, stylish, and worth every penny. Fantastic brand!"</p>
+      <p>- Sarah L.</p>
+    </div>
+  </article>
+</section>
+<!-- END Testimonials Section --> 
+
+<!-- Contact Section -->
+<footer id="contact">
+  <h2>Location</h2>
+  <address>
+    13602 N Cave Creek Road<br>
+    Phoenix, Arizona 85022
+  </address>
+  <h2>Contact</h2>
+  <p>Phone: 602-867-3323</p>
+
+  <a href="https://form.jotform.com/243298155437161" class="button-contact">Contact Us
+  </a>
+<!--links to their socials-->
+  <div class="social-icons">
+    <a href="https://www.facebook.com/HeritageHatshop/" class="fa fa-facebook"></a>
+    <a href="https://www.youtube.com/channel/UC0qMDLhFFoK-O6jRrkGCS1w" class="fa fa-youtube"></a>
+  </div>
+</footer>
+
+</body>
+</html>
